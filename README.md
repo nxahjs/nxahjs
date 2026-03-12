@@ -16,7 +16,7 @@ In the summer of 2024, I attended a two-day virtual work experience event with I
 
 <h2>Hobbies</h2>
  <li>
-  In my spare time, I have taught myself <a href="https://instagram.com/petulantpeanuts">guitar</a>, and I frequently play and post videos to my Instagram. 🎸
+  In my spare time, I have taught myself <a href="https://instagram.com/noahsonguitar">guitar</a>, and I frequently play and post videos to my Instagram. 🎸
  </li>
  <li>
   I also love to tinker with hardware such as PCs, Laptops, Phones, and Game Consoles. 🎮
